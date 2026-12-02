@@ -1,7 +1,7 @@
 pkgbase = linux-xmonad
 	pkgdesc = Linux EEVDF + LTO + AutoFDO + Propeller Cachy Sauce Kernel by CachyOS with other patches and improvements.
 	pkgver = 7.3.7
-	pkgrel = 1
+	pkgrel = 2
 	url = https://github.com/CachyOS/linux-cachyos
 	arch = x86_64
 	license = GPL-2.0-only
@@ -37,10 +37,9 @@ pkgbase = linux-xmonad
 	source = config
 	source = https://raw.githubusercontent.com/cachyos/kernel-patches/master/7.3/misc/dkms-clang.patch
 	source = git+https://github.com/cachyos/zfs.git#commit=fb48c76e17d3e0092fbba430a9eec1960e1b9961
-	source = https://download.nvidia.com/XFree86/NVIDIA-kernel-module-source/NVIDIA-kernel-module-source-620.73.04.tar.xz
+	source = https://download.nvidia.com/XFree86/NVIDIA-kernel-module-source/NVIDIA-kernel-module-source-620.85.02.tar.xz
 	source = https://raw.githubusercontent.com/cachyos/kernel-patches/master/7.3/misc/nvidia/0001-fix-dsc-correct-RC-parameter-tables-to-match-VESA-DS.patch
 	source = https://raw.githubusercontent.com/cachyos/kernel-patches/master/7.3/misc/nvidia/0002-fix-dp-add-Bigscreen-Beyond-VR-headset-to-WAR-databa.patch
-	source = https://raw.githubusercontent.com/cachyos/kernel-patches/master/7.3/misc/nvidia/0004-Open-sysfs-config-from-the-userspace-root-on-7.3.patch
 	source = git+https://github.com/aravance/r8125.git
 	validpgpkeys = E18447AC260021D31F3FF6C4C8A2A4774B8B63C4
 	validpgpkeys = E8B9AA39F054E30E8290D492C3C4820857F654FE
@@ -65,7 +64,7 @@ pkgname = linux-xmonad
 	provides = NTSYNC-MODULE
 	provides = VHBA-MODULE
 	provides = ADIOS-MODULE
-	provides = linux-cachyos-lto=7.3.7-1
+	provides = linux-cachyos-lto=7.3.7-2
 	replaces = linux-cachyos-lto
 
 pkgname = linux-xmonad-headers
@@ -85,21 +84,21 @@ pkgname = linux-xmonad-headers
 	depends = lld
 	depends = pahole>=1:1.32-2
 	provides = LINUX-HEADERS
-	provides = linux-cachyos-lto-headers=7.3.7-1
+	provides = linux-cachyos-lto-headers=7.3.7-2
 	replaces = linux-cachyos-lto-headers
 
 pkgname = linux-xmonad-zfs
 	pkgdesc = zfs module for the Linux EEVDF + LTO + AutoFDO + Propeller Cachy Sauce Kernel by CachyOS with other patches and improvements. kernel
 	license = CDDL
 	depends = pahole
-	depends = linux-xmonad=7.3.7-1
+	depends = linux-xmonad=7.3.7-2
 	provides = ZFS-MODULE
 
 pkgname = linux-xmonad-nvidia-open
-	pkgdesc = nvidia open modules of 620.73.04 driver for the linux-xmonad kernel
+	pkgdesc = nvidia open modules of 620.85.02 driver for the linux-xmonad kernel
 	license = MIT AND GPL-2.0-only
-	depends = linux-xmonad=7.3.7-1
-	depends = nvidia-utils=620.73.04
+	depends = linux-xmonad=7.3.7-2
+	depends = nvidia-utils=620.85.02
 	depends = libglvnd
 	provides = NVIDIA-MODULE
 	conflicts = linux-xmonad-nvidia
@@ -108,4 +107,4 @@ pkgname = linux-xmonad-nvidia-open
 pkgname = linux-xmonad-r8125
 	pkgdesc = r8125 modules for the linux-xmonad kernel
 	license = GPL-2.0-only
-	depends = linux-xmonad=7.3.7-1
+	depends = linux-xmonad=7.3.7-2
