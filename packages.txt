@@ -16,6 +16,7 @@ vscodium-marketplace
 shim-signed
 nvidia-utils
 cardwire
+zalo-for-linux-git
 
 #####
 # Local packages
