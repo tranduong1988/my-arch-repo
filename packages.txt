@@ -14,11 +14,8 @@ waypaper
 vscodium
 vscodium-marketplace
 shim-signed
-nvidia-utils
 cardwire
-zalo-for-linux-git
 
 #####
 # Local packages
 local:nvidia-laptop-power-cfg
-local:linux-xmonad
