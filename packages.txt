@@ -1,20 +1,21 @@
 #####
 # AUR packages
 awesome-luajit-git
+brave-origin-bin
+cardwire
+downgrade
+grub-hook
+localsend
 miktex
 pacman
 paru
-grub-hook
-brave-origin-bin
-downgrade
-localsend
 python-imageio-ffmpeg
 python-screeninfo
-waypaper
+shim-signed
 vscodium
 vscodium-marketplace
-shim-signed
-cardwire
+waypaper
+zalo-for-linux-git
 
 #####
 # Local packages
