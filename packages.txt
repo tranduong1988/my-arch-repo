@@ -12,6 +12,7 @@ paru
 python-imageio-ffmpeg
 python-screeninfo
 shim-signed
+ventoy
 vscodium
 vscodium-marketplace
 waypaper
